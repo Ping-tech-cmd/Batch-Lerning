@@ -1,0 +1,7 @@
+Right click and click New click textDocument
+Right click and click rename name it what you want.Bat
+
+
+
+now if you can,t see .txt 
+click View show file exstenshons
